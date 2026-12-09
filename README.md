@@ -8,6 +8,8 @@
   <img src="images/gameplay.png" alt="Tetris-2048 gameplay: numbered tetromino falling on the grid, with score, level and next pieces on the right" width="420">
 </p>
 
+**▶ Play it in your browser:** a JavaScript version with the same rules runs on my portfolio: [dubomr.github.io/#tetris2048](https://dubomr.github.io/#tetris2048)
+
 Tetris-2048 is a challenging puzzle game that merges the classic block-stacking gameplay of Tetris with the number-merging mechanics of 2048. Control falling tetrominoes made of numbered tiles, and strategically place them to create higher numbers. The ultimate goal is to form the 2048 tile while clearing lines and maximizing your score.
 
 ## Features
